@@ -9,7 +9,7 @@
     "test": "ng test",
     "server": "json-server ./api/db.json",
     "server:prod": "json-server ./api/db.prod.json --port 4000",
-    "deploy:api": "cd api; docker build --tag cursoangular-api .; docker run -p 4000:4000 --name cursoangular-api-container -d cursoangular-api",
+    "deploy:api": "cd api; docker rm container cursoangular-api; docker rm image cursoangular-api-container; docker build --tag cursoangular-api .; docker run -p 4000:4000 --name cursoangular-api-container -d cursoangular-api",
     "deploy:app": "docker rm container cursoangular-app-container; docker rm image cursoangular-app; docker build --tag cursoangular-app .; docker run -p 4200:80 --name cursoangular-app-container -d cursoangular-app"
   },
   "private": true,
