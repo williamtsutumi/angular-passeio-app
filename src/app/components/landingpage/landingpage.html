@@ -3,11 +3,11 @@
         <h1 class="text-4xl font-bold mb-4">Bem vindo à sua lista de lugares favoritos!</h1>
         <p class="text-lg mb-6">Explore, organize e compartilhe os lugares que você adora.</p>
 
-        <button (click)="navegar()" class="bg-white text-blue-400 font-semibold py-3 px-8 rounded-full hover:bg-gray-100 flex space-x-3 items-center hover:pointer" *ngIf="isLoggedIn()">
+        <button (click)="navegar()" class="bg-white text-blue-400 font-semibold py-3 px-8 rounded-full cursor-pointer hover:bg-gray-100 flex space-x-3 items-center hover:pointer" *ngIf="isLoggedIn()">
             Olá {{ profile?.name }}, clique aqui para aproveitar o site
         </button>
 
-        <button (click)="logarComGoogle()" class="bg-white text-blue-400 font-semibold py-3 px-8 rounded-full hover:bg-gray-100 flex space-x-3 items-center hover:pointer" *ngIf="!isLoggedIn()">
+        <button (click)="logarComGoogle()" class="bg-white text-blue-400 font-semibold py-3 px-8 rounded-full cursor-pointer flex space-x-3 items-center hover:pointer" *ngIf="!isLoggedIn()">
             <img src="https://img.icons8.com/color/1200/google-logo.jpg" width="50px"> Logar com Google
         </button>
     </div>

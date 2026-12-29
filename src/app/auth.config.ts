@@ -4,7 +4,7 @@ import { environment } from "../environments/environment";
 export const auth: AuthConfig = {
     issuer: 'https://accounts.google.com',
     redirectUri: window.location.origin,
-    clientId: `${environment.clientId}`,
+    clientId: "1034031073645-kpbshc36s2cjj213qkqi6nr7g2itlsci.apps.googleusercontent.com",
     scope: 'openid profile email',
     strictDiscoveryDocumentValidation: false
 }
