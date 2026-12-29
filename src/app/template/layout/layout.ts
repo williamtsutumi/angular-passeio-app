@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { LayoutProps } from './layoutprops';
 import { ActivatedRoute, Router, ROUTER_CONFIGURATION } from '@angular/router';
 import { filter, map } from 'rxjs';
+import { Authgoogle } from '../../services/authgoogle';
 
 @Component({
   selector: 'app-layout',
@@ -13,7 +14,11 @@ export class Layout implements OnInit {
 
   props: LayoutProps = { titulo: '', subtitulo: '' };
 
-  constructor(private router: Router, private activatedRoute: ActivatedRoute) {
+  constructor(
+    private router: Router,
+    private activatedRoute: ActivatedRoute,
+    private loginService: Authgoogle
+  ) {
     
   }
 
@@ -29,5 +34,9 @@ export class Layout implements OnInit {
     while (rotaChild?.firstChild) rotaChild = rotaChild.firstChild;
 
     return rotaChild?.snapshot.data as LayoutProps;
+  }
+
+  logout() {
+    this.loginService.logout();
   }
 }
