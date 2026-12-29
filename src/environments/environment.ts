@@ -1,4 +1,5 @@
 export const environment = {
-  production: false,
-  clientId: ''
+  production: undefined,
+  clientId: 'insert google auth clientid',
+  apiUrl: ''
 };

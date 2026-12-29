@@ -5,3 +5,5 @@ Projeto de curso Angular com Angular Modular
 <img width="545" height="868" alt="image" src="https://github.com/user-attachments/assets/10165c28-8382-45d5-b786-87dd2dd1ec98" />
 
 
+npm run server
+ng serve

@@ -1,0 +1,45 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Restaurantes",
+      "descricao": "Lugares para alimentação"
+    },
+    {
+      "nome": "Shoppings",
+      "descricao": "Lugares para passear Atualizado",
+      "id": "9YGp2EUnDak"
+    },
+    {
+      "nome": "Restaurantes",
+      "descricao": "Melhores comidas da região",
+      "id": "NvYyuhEdU0s"
+    },
+    {
+      "nome": "Hoteis",
+      "descricao": "As melhores hospitalidades",
+      "id": "6um8EvC8ykA"
+    },
+    {
+      "nome": "Parques",
+      "descricao": "Viver bem",
+      "id": "pKglvyW8UV8"
+    },
+    {
+      "nome": "Praias",
+      "descricao": "Lugares para as férias de ano novo",
+      "id": "2anA8iwFzsQ"
+    }
+  ],
+  "lugares": [
+    {
+      "nome": "Praia do Zé",
+      "categoria": "Praias",
+      "localizacao": "Rio de Janeiro, RJ",
+      "urlFoto": "https://conhecimentocientifico.r7.com/wp-content/uploads/2020/09/praias-o-que-sao-caracteristicas-e-importancia-para-o-meio-ambiente-5.jpg",
+      "avaliacao": "4",
+      "id": "PBwHyiQTysA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
