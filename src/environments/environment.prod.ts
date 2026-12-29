@@ -1,5 +1,5 @@
 export const environment = {
-  production: true,
+  production: false,
   clientId: 'insert google auth clientid',
   apiUrl: 'http://localhost:4000'
 };
