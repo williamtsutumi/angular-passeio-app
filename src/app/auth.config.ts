@@ -1,5 +1,5 @@
 import { AuthConfig } from "angular-oauth2-oidc";
-import { environment } from "../enviroments/environment";
+import { environment } from "../environments/environment";
 
 export const auth: AuthConfig = {
     issuer: 'https://accounts.google.com',
